@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Sonieva Oliviera ALPHONSE 👋
 
-<!--
-**Sonieva08/Sonieva08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Science Graduate  
+🔐 Interested in Cybersecurity, Software Development, Systems & Networks
 
-Here are some ideas to get you started:
+I enjoy building software solutions, exploring cybersecurity concepts and learning new technologies through academic, personal and practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- 🎓 Computer Science Graduate
+- 🔐 Interested in Cybersecurity and Computer Systems
+- 💻 Software Development
+- 🌐 Systems and Networks
+- 🚀 Constantly learning and improving my technical skills
+
+## Technical Interests
+
+- Software Development
+- Cybersecurity
+- Computer Networks
+- Systems Administration
+- Databases
+
+## Featured Projects
+
+- **LajanAnsanm** — A digital tool for managing tontine / sòl contributions and schedules.
+- **LevelUp Quiz** — An educational quiz application.
+- **GestFloreChicGirlsStore** — A stock and sales management application.
+- **Cybersecurity Risk Analysis** — Academic research on cybersecurity risks associated with payment systems in Haiti.
+
+## Portfolio
+
+🌐 https://sonieva08.github.io/
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/sonieva07/
+- GitHub: https://github.com/Sonieva08
